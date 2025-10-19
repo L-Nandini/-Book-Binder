@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Book Notes</title>
+    <style>
+        header {
+    background: #0073e6;
+    color: white;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+/* Ensure the page takes full height */
+html, body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Main content should expand to push the footer down */
+main {
+    flex: 1;
+}
+
+/* Footer styling */
+.footer-container {
+    text-align: center;
+    padding: 15px;
+    background-color: #0073e6;
+    color: white;
+    position: relative;
+    width: 100%;
+}
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>About the Book Notes Website</h1>
+        <nav >
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+        </nav>
+    </header>
+
+    <main class="content-container">
+        <section class="about-section">
+            <h2>Welcome to Book Notes!</h2>
+            <p>This website is a simple application where you can store, manage, and review the non-fiction books you've read.</p>
+            <p>As a book lover, I often forget key takeaways from the books I read, so I created this project to organize my thoughts and notes in a systematic way. It allows me to easily track my books, review them, and revisit important ideas.</p>
+            <p>The Book Notes website features:</p>
+            <ul class="feature-list">
+                <li>Easy CRUD operations for managing books and reviews.</li>
+                <li>Integration with the Open Library API to fetch book covers automatically.</li>
+                <li>A user-friendly interface built with Node.js, Express, and EJS.</li>
+                <li>Ability to sort books by rating, recency, and title.</li>
+            </ul>
+            <p>Thank you for checking it out! Feel free to explore and add your own books to the collection!</p>
+        </section>
+    </main>
+
+    <footer class="footer-container">
+        <p>© 2025 Book Notes Website | Built with ❤️ by Nandini</p>
+    </footer>
+</body>
+</html>
